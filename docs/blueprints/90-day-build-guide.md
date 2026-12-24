@@ -158,6 +158,13 @@ def extract_signal(title, body, *, prompt_version):
     return parse_json(resp.content[0].text)
 ```
 
+!!! warning "This sample no longer runs as written (25 December 2026)"
+    Its model, `claude-sonnet-4-5-20250929`, was retired on 30 November 2026,
+    so the call returns a 404 error. The successor is `claude-sonnet-5-6`.
+    Thinking cannot be switched off there: leave more room in `max_tokens`
+    and pick the text block by its type, because `content[0]` can be a
+    thinking block. The sample was not run with the new model.
+
 **DuckDB FTS for Korean** has one gotcha: the built-in Snowball stemmers don't speak Korean. Pre-tokenize with Kiwi into a whitespace-joined column and index with `stemmer='none'`. FTS does not auto-update on INSERT — rebuild nightly.
 
 ### 1.5 Prompt library skeleton (versioned constants)
