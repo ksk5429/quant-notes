@@ -25,6 +25,19 @@ Brier-best personas: `contrarian` (0.199), `inside_view` (0.206),
 `premortem` (0.207). The baseline stays authoritative through Phase 1;
 the new workspace is additive.
 
+!!! note "Added 25 December 2026: 0.206 and 0.2026"
+    This page gives 0.206 for 200 markets,
+    [Brier parity](../progress/brier-parity.md) gives 0.2026. The evaluation
+    script of the first engine saves two scores per run, one before and one
+    after extremization
+    ([`run_retrodiction.py`](https://github.com/ksk5429/quant/blob/main/src/prediction/run_retrodiction.py)).
+    0.2026 is the score before it; 0.206 is most likely the score after it.
+
+    The crowd score 0.084 is Polymarket's own statistic for all its resolved
+    markets
+    ([literature review, reference 3](https://github.com/ksk5429/quant/blob/main/docs/Literature_Review_Multi_Agent_LLM_Prediction_Markets.md)),
+    not the crowd's score on these 200. The comparison is only a rough guide.
+
 !!! note "Retrodiction is news-free on purpose"
     Injecting today's `kfish.articles` into a market that resolved
     yesterday would be future-leak and poison the Brier comparison.

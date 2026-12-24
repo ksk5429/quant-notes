@@ -101,8 +101,8 @@ threshold. This caught the Zelenskyy-class case in backtest.
 - **<50 high-profile disputes** → wide posteriors
 - **Managed Proposer regime change** (UMIP-189, Aug 2025) → segment training
   data; old dispute rates don't apply
-- **HIP-4 has no dispute history yet** → scores there are low-confidence until
-  mainnet accumulates samples
+- **No HIP-4 data was used** → scores there are low-confidence (HIP-4 has been
+  live on mainnet since May 2026)
 - **UMA top-10 concentration** is community-derived, not officially published
   — re-verify from the voting-v2 subgraph before using as a load-bearing
   feature.
