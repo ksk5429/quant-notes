@@ -5,6 +5,21 @@ description: Monitoring when Hyperliquid's event-contract venue goes live
 
 # HIP-4 watch
 
+!!! warning "Correction, 25 December 2026: HIP-4 is live on mainnet"
+    The text below describes April 2026.
+
+    - Hyperliquid's public info endpoint now lists open outcome markets on
+      mainnet when asked for `{"type": "outcomeMeta"}` (asked on 25 December
+      2026). [The Block](https://www.theblock.co/news/ecosystems/2026-05-26-hyperliquid-validator-prediction-markets-402511)
+      dates the start to 2 May 2026.
+    - The test described below cannot see them. It looks for `HIP4_*`, `*-YES`
+      and `*-NO` among the listed symbols, and none of the 235 mainnet symbols
+      in `meta` has such a name. A watchdog has to read `outcomeMeta`.
+    - How the markets work:
+      [Hyperliquid documentation](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets).
+
+    Added by an AI agent; no person has checked this.
+
 HIP-4 event contracts are Hyperliquid's answer to Polymarket-style binary
 markets on-chain. As of April 2026 they are **testnet-only**; mainnet launch
 date is speculative. All hypekr-bot HIP-4 handlers are feature-gated on the

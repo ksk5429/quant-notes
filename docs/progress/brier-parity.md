@@ -72,3 +72,6 @@ The nightly runner (`.github/workflows/nightly.yml`) runs the new path
 against a fresh batch of resolved markets; the parity script runs at the end
 and annotates the status here. After the 7th consecutive green, legacy `src/`
 is archivable.
+
+!!! note "25 December 2026"
+    No night after the first has been recorded on this page.

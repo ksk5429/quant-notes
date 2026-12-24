@@ -11,7 +11,21 @@ description: Development notes and progress log for the K-Fish prediction-market
 > [ksk5429/kfish][kfish] monorepo; the public risk analyzer lives at
 > [ksk5429/polymarket-oracle-risk][oracle].
 
-!!! abstract "Quick facts"
+!!! info "Status on 25 December 2026"
+    These pages describe K-Fish as of 19 and 20 April 2026. No later progress
+    is reported here. What has changed since, or was wrong:
+
+    - `polymarket-oracle-risk` is not on PyPI and has no release. It installs
+      from GitHub and contains no fitted model
+      ([details](architecture/oracle-risk.md)).
+    - HIP-4 is live on Hyperliquid mainnet ([details](progress/hip4-watch.md)).
+    - Two Brier scores are quoted for 200 markets, 0.2026 and 0.206
+      ([which is which](docs/validation.md#baseline-retrodiction-on-resolved-markets)).
+
+    Added by an AI agent after building the site and testing its links. No
+    person has checked this.
+
+!!! abstract "Quick facts (April 2026)"
     - **Baseline**: Brier **0.1799** on N=100, **0.2026** on N=200 resolved Polymarket markets (legacy engine)
     - **Parity**: new kfish-core calibration matches legacy Brier **exact to 4 decimal places** across all three archived runs
     - **Public endpoints live**: Polymarket Gamma + UMA OOv2 + Managed OOv2 (validated April 2026)

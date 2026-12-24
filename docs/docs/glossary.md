@@ -26,9 +26,10 @@ and the market price, in basis points: `10000 × (p − price)`.
 **Gamma** — Polymarket's read-only REST API for market metadata
 (questions, slugs, resolution sources, volume).
 
-**HIP-4** — Hyperliquid Improvement Proposal 4. Binary perpetuals on
-Hyperliquid. Not live on mainnet as of 2026-04-20; K-Fish HL handlers
-feature-gated to testnet.
+**HIP-4** — Hyperliquid Improvement Proposal 4. Outcome contracts on
+Hyperliquid: dated and fully collateralized, without leverage. Live on
+mainnet since May 2026 ([HIP-4 watch](../progress/hip4-watch.md)); K-Fish HL
+handlers feature-gated to testnet (as of 2026-04-20).
 
 **Oracle (UMA)** — Decentralized dispute resolution for Polymarket.
 Proposers post a price; bonders dispute; the DAO settles. K-Fish tracks

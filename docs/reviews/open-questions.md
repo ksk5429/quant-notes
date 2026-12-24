@@ -42,6 +42,10 @@ space before we split into `kfish` (private) + `polymarket-oracle-risk`
 
 **Current lean**: archive with a deprecation notice.
 
+**Update, 25 December 2026**: since 19 April 2026 the repository is an
+overview page that points to the other repos ("Repurpose"). The code of the
+first engine is still in it.
+
 ## 2. Korean bot — launch criteria
 
 The blueprint targets a Q3 2026 soft launch into 2-3 trusted KR Telegram
