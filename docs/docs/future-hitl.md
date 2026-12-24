@@ -248,7 +248,7 @@ tier.
 
 ### MCP Elicitation (native)
 
-- **URL:** [MCP elicitation support (Claude Code 2.1.76+)](https://claudelab.net/en/articles/claude-code/mcp-elicitation-support) -
+- **URL:** [MCP elicitation in Claude Code](https://code.claude.com/docs/en/mcp) -
   [PulseMCP newsletter on elicitations](https://www.pulsemcp.com/posts/newsletter-claude-integrations-elicitations-mcp-conference)
 - **One-liner:** Part of the MCP spec since late 2025 - servers can send
   `elicitation/create` requests with a message and JSON schema, and Claude

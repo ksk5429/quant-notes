@@ -28,7 +28,7 @@ Categories you'll see:
 
 **Good first discussion topics**, if you're not sure what to say:
 
-- "Walk me through how the [9-persona swarm](https://ksk5429.github.io/quant-notes/architecture/swarm-calibration/)
+- "Walk me through how the [9-persona swarm](https://ksk5429.github.io/quant-notes/docs/swarm/)
   is different from just asking Claude 9 times."
 - "Why [DuckDB instead of Postgres](https://ksk5429.github.io/quant-notes/architecture/adrs/#adr-0002)?"
 - "Help me understand the [Brier-parity evidence](https://ksk5429.github.io/quant-notes/progress/brier-parity/)

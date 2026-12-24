@@ -7,6 +7,10 @@ description: Install, migrate, and run a first retrodiction
 
 The minimum-viable path from a cold clone to a working forecast.
 
+!!! note "Needs access to the private repository"
+    These steps are for people with access to `ksk5429/kfish`. The public
+    part is [`polymarket-oracle-risk`](../architecture/oracle-risk.md).
+
 ## 1. Prerequisites
 
 | Tool | Version | Purpose |

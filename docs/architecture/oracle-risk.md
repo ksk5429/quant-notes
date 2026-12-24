@@ -7,8 +7,23 @@ description: The public polymarket-oracle-risk package
 
 The public [`polymarket-oracle-risk`][repo] package scores Polymarket markets
 on manipulation-risk, from 0 (objective named source) to ~1 (pure moderator
-judgment). It's the refusal-gate input for K-Fish trading and also stands
-alone on PyPI as a PhD-adjacent research contribution.
+judgment). It's the refusal-gate input for K-Fish trading and is meant to
+stand alone as a PhD-adjacent research contribution.
+
+!!! warning "What the public package contains (checked 25 December 2026)"
+    This page describes the design. The repository today:
+
+    - It is not on PyPI and has no release. An earlier version of this page
+      said it was on PyPI. Install it with
+      `pip install "git+https://github.com/ksk5429/polymarket-oracle-risk"`.
+    - It has no fitted posterior, no dispute data and no backtest result.
+      Without a posterior every market gets the same score.
+    - You supply all 13 inputs; nothing in the package computes them from
+      market data. For the subjectivity score there is a built-in rule, or you
+      connect a language model. The per-category shrinkage of dispute rates is
+      not in the code.
+    - The gate caps a position at `capital` × cap × (1 − `risk.mean`). It does
+      not compute a Kelly size.
 
 ## Feature vector
 
