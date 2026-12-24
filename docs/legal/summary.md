@@ -91,7 +91,7 @@ Other active moves:
 
 Chambers-ranked Band 1 FinTech Legal (South Korea), 2025/2026:
 
-- [**Kim & Chang** (김&장)](https://www.kimchang.com/en/) — largest firm, strongest regulatory bench
+- [**Kim & Chang** (김&장)](https://www.kimchang.com/en/main.kc) — largest firm, strongest regulatory bench
 - [**Lee & Ko** (이앤코)](https://www.leeko.com/) — Band 1 FinTech 2026, individually-ranked crypto partners
 - [**Yulchon LLC** (율촌)](https://www.yulchon.com/) — fintech-forward
 

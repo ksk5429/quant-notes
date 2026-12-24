@@ -11,7 +11,7 @@ body:
     attributes:
       label: Which page?
       description: URL or file path. E.g. `architecture/adrs` or `docs/progress/brier-parity.md`.
-      placeholder: e.g. architecture/swarm-calibration
+      placeholder: e.g. docs/swarm
     validations:
       required: true
   - type: textarea

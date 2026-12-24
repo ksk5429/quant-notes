@@ -64,7 +64,8 @@ flowchart TB
    item, and oracle event joins on the same UTC timeline. Core package:
    `packages/kfish-common/`. App: `apps/kfish-core/`.
 2. **polymarket-oracle-risk** — MIT-licensed, public, Bayesian risk scorer
-   for UMA Optimistic Oracle resolutions. Target: PyPI `v0.1.0`.
+   for UMA Optimistic Oracle resolutions. Target: PyPI `v0.1.0` (not
+   published as of 25 December 2026).
 3. **hypekr-bot** — private Korean Telegram bot on Hyperliquid with
    per-user agent wallets; builder-fee revenue; HIP-4 handlers feature-gated.
 
@@ -74,7 +75,8 @@ The three are coupled only through the DuckDB warehouse and the shared
 ## Writing style
 
 - Code references use `[file.py:symbol](link)` pointing into the private
-  monorepo where applicable, or into this docs site's source.
+  monorepo where applicable, or into this docs site's source. Links to
+  `ksk5429/kfish` show 404 unless you have access.
 - Every algorithmic decision cites a paper or a documented OSS
   implementation (Rule R6 in `CLAUDE.md`).
 - Mathematical notation uses MathJax: display equations as `$$ … $$`,

@@ -74,10 +74,10 @@ Concrete ways that move the project forward:
   has clear reasoning. If you think it's wrong, the comments on the
   open-questions page are where that lives — and a single well-argued
   dissent can flip a design.
-- **Reproduce a reported result.** [Brier parity](progress/brier-parity.md)
-  claims exact match on three legacy runs. If you can run
-  `python scripts/brier_parity.py --all` and see the same numbers,
-  that's an independent verification.
+- **Question a reported result.** [Brier parity](progress/brier-parity.md)
+  claims exact match on three legacy runs. The script and the run files
+  are not public, so it cannot be rerun from outside. Questions about the
+  evidence are welcome.
 - **Nominate a paper.** If you've read something in LLM calibration /
   prediction-market research / Bayesian risk modeling that we should
   engage with, drop it in Discussions.
@@ -118,8 +118,7 @@ Substantive contributors get credit:
 - **One good review** that changes a design → acknowledged in the build
   log entry that captures the change.
 - **Multiple reviews / sustained engagement** → listed in the
-  [AUTHORS](https://github.com/ksk5429/quant-notes/blob/main/AUTHORS)
-  file (created as soon as there's a second name to add).
+  `AUTHORS` file (created as soon as there's a second name to add).
 - **Port / translation work** → author credit on the translated page
   via the page's front-matter `authors:` field.
 
