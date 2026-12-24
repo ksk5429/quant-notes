@@ -32,6 +32,7 @@ theme:
     - search.highlight
     - content.code.copy
     - content.code.annotate
+    - content.action.edit
     - content.tabs.link
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -61,9 +62,9 @@ theme:
     text: Inter
     code: JetBrains Mono
 
-repo_name: ksk5429/kfish
-repo_url: https://github.com/ksk5429/kfish
-edit_uri: edit/main/quant-notes-site/docs/
+repo_name: ksk5429/quant-notes
+repo_url: https://github.com/ksk5429/quant-notes
+edit_uri: edit/main/docs/
 
 markdown_extensions:
   - abbr
