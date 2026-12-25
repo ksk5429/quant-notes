@@ -94,7 +94,8 @@ $$
 
 The width guard is a CVaR-style second gate — a wide posterior means we don't
 trust the point estimate, so we refuse even if the mean is below the hard
-threshold. This caught the Zelenskyy-class case in backtest.
+threshold. Whether it would have caught the Zelenskyy market is not tested: that
+needs a model fitted to dispute data.
 
 ## Honest limitations
 
